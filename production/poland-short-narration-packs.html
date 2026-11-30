@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Poland Short Narration Packs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet"><style>
+:root{
+ /* one visual world: imperial night. Sidebar index + long reference column */
+ --bg:#10151c; --panel:#18202a; --line:#2a3542; --ink:#dfe4ea; --muted:#93a0ad; --gold:#d6b46a; --blue:#6f93c4; --red:#c4574f;
+ --display:"Cormorant Garamond",Georgia,serif; --body:"Public Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+ color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--body)}
+a{color:var(--gold)}
+.wrap{display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px;max-width:1280px;margin:0 auto;padding:32px 24px 80px}
+nav{position:sticky;top:24px;align-self:start;display:flex;flex-direction:column;gap:6px;font-size:14px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 8px;border-left:2px solid transparent}
+nav a:hover,nav a:focus-visible{color:var(--ink);border-left-color:var(--gold);outline:none}
+header h1{font:600 42px/1.1 var(--display);margin:0 0 8px;text-wrap:balance;color:var(--gold)}
+header p{margin:0;color:var(--muted)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.facts span{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;font-variant-numeric:tabular-nums}
+section{margin-top:56px;scroll-margin-top:20px}
+h2{font:600 30px/1.2 var(--display);margin:0 0 6px;color:var(--gold);display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+h2 small{font:400 13px var(--body);color:var(--muted)}
+h3{font:600 21px/1.25 var(--display);margin:0;color:var(--ink)}
+.lead{color:var(--muted);max-width:70ch;margin:0 0 18px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.tag{font:600 11px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;padding:4px 8px;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
+.tag.SELFIE{color:#f0c98a;border-color:#6b5631}
+.tag.CINEMATIC{color:#a9c4ea;border-color:#34507a}
+.tag.EDIT{color:#b5bec8}
+.cb{position:relative}
+.cb pre{margin:0;white-space:pre-wrap;word-break:break-word;font:13px/1.55 var(--mono);background:#0c1117;border:1px solid var(--line);border-radius:6px;padding:12px 12px 12px 12px;padding-right:76px;color:#cdd5dd;max-height:280px;overflow:auto}
+button.copy{position:absolute;top:8px;right:8px;font:600 12px var(--body);background:var(--gold);color:#1a1408;border:0;border-radius:4px;padding:5px 10px;cursor:pointer}
+button.copy:hover{filter:brightness(1.1)}
+button.copy:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+button.copy.done{background:#7fb38a}
+.big{margin-bottom:14px}
+.clips{display:flex;flex-direction:column;gap:10px}
+.clip{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 14px}
+.clip .num{font:600 26px/1 var(--display);color:var(--gold);font-variant-numeric:tabular-nums}
+.clip .tm{font:12px var(--mono);color:var(--muted);margin-top:4px}
+.clip .body{display:flex;flex-direction:column;gap:8px}
+.clip .act{margin:0}
+.clip .line{margin:0;font-family:var(--display);font-size:18px;font-style:italic;color:#efe6d2}
+.split{color:var(--red);font-weight:600}
+.titlecard{color:var(--gold);font-family:var(--display);font-style:italic}
+.seqhead{font:600 13px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin:18px 0 2px}
+ol.steps{padding-left:22px;max-width:75ch} ol.steps li{margin-bottom:8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+.tablewrap{overflow-x:auto}
+@media (max-width:820px){.wrap{grid-template-columns:1fr} nav{position:static;flex-direction:row;flex-wrap:wrap} .grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font:12px var(--mono);background:#0c1117;border:1px solid var(--line);border-radius:4px;padding:2px 7px;color:var(--gold)}.seg{margin:0;font-family:var(--display);font-style:italic;font-size:17px;color:#efe6d2}.sid{font:600 22px/1 var(--display);color:var(--gold)}.note{color:var(--muted);font-size:13px;margin:0}</style></head><body><div class="wrap">
+<nav aria-label="Sections"><a href="#how">How to use</a><a href="#packs">Packs V01–V09</a></nav><main>
+<header><h1>Narration Packs · I Made My Ex King of Poland</h1><p>Catherine's off-camera lines for the 10 silent flashback takes, packed into 15-second generations for audio extraction</p>
+<div class="facts"><span>9 generations</span><span>10 flashback takes covered</span><span>15s each</span><span>Same Catherine voice as always</span></div></header>
+<section id="how"><h2>How to use</h2><ol class="steps">
+<li>Generate each pack as a 15-second video with any still, dark start image. The picture does not matter.</li>
+<li>Extract the audio. Lines are separated by about a second of silence, so each one is easy to find on the waveform.</li>
+<li>Each line is labelled with the take it goes over (P03, P04…). A take with two or three lines may have them spread across two packs: place them in order over that take.</li>
+<li>The voice description is word-for-word the one used in every earlier pack. If a pack drifts in voice or order, regenerate only that pack.</li></ol></section>
+<section id="packs"><h2>Packs</h2><div class="cb big"><button type="button" class="copy" data-t="p1">Copy all packs</button><pre id="p1">NARRATION PACK V01 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-8.5s] Wry storytelling, low-medium pitch, unhurried. Say the year as &#x27;seventeen fifty-five&#x27;. Flat and weary on &#x27;very bored&#x27;. &quot;1755. I am twenty-six, married to the worst husband in Russia, and very bored.&quot;
+[9.3-13.8s] Wry storytelling, low-medium pitch, unhurried. Say the year as &#x27;seventeen fifty-five&#x27;. Flat and weary on &#x27;very bored&#x27;. &quot;Then the British ambassador arrives with a new secretary.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.
+
+----------
+
+NARRATION PACK V02 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-4.5s] Amused, slightly fond list, each word its own small beat. A little smile on &#x27;Blushes.&#x27; Say the name carefully: Stah-NEE-swahf Pon-yah-TOFF-skee. &quot;Polish. Tall. Speaks many languages. Reads philosophy. Blushes.&quot;
+[5.3-7.8s] Amused, slightly fond list, each word its own small beat. A little smile on &#x27;Blushes.&#x27; Say the name carefully: Stah-NEE-swahf Pon-yah-TOFF-skee. &quot;His name: Stanisław Poniatowski.&quot;
+[8.6-13.1s] Dry and mocking. Deadpan on &#x27;Very subtle.&#x27; A tiny pause before &#x27;Everybody noticed.&#x27;, delivered flat. &quot;He sneaked into the palace in a blond wig.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.
+
+----------
+
+NARRATION PACK V03 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-4.0s] Dry and mocking. Deadpan on &#x27;Very subtle.&#x27; A tiny pause before &#x27;Everybody noticed.&#x27;, delivered flat. &quot;A disguise. Very subtle. Nobody noticed.&quot;
+[4.8-6.3s] Dry and mocking. Deadpan on &#x27;Very subtle.&#x27; A tiny pause before &#x27;Everybody noticed.&#x27;, delivered flat. &quot;Everybody noticed.&quot;
+[7.1-12.6s] Low and suspenseful, a storyteller building tension. A small teasing lift on the question. &quot;Then, one night, my husband&#x27;s guards caught Stanisław in his wig.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.
+
+----------
+
+NARRATION PACK V04 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-4.5s] Low and suspenseful, a storyteller building tension. A small teasing lift on the question. &quot;Did my husband throw him in prison?&quot;
+[5.3-9.3s] Deadpan disbelief, clipped short phrases with small pauses. Dry and slow on &#x27;The most awkward dinner in Russian history.&#x27; A sly beat before &#x27;And I have attended many.&#x27; &quot;No. He invited him to supper. With me.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.
+
+----------
+
+NARRATION PACK V05 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-5.5s] Deadpan disbelief, clipped short phrases with small pauses. Dry and slow on &#x27;The most awkward dinner in Russian history.&#x27; A sly beat before &#x27;And I have attended many.&#x27; &quot;And with his own mistress. Four of us. One table.&quot;
+[6.3-12.3s] Deadpan disbelief, clipped short phrases with small pauses. Dry and slow on &#x27;The most awkward dinner in Russian history.&#x27; A sly beat before &#x27;And I have attended many.&#x27; &quot;The most awkward dinner in Russian history. And I have attended many.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.
+
+----------
+
+NARRATION PACK V06 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-4.5s] Matter-of-fact. &#x27;I cried. Briefly.&#x27; flat and quick. Brisk, practical and a little proud on &#x27;I had an empire to take.&#x27; &quot;After that, Stanisław was sent home to Poland.&quot;
+[5.3-7.3s] Matter-of-fact. &#x27;I cried. Briefly.&#x27; flat and quick. Brisk, practical and a little proud on &#x27;I had an empire to take.&#x27; &quot;I cried. Briefly.&quot;
+[8.1-11.6s] Matter-of-fact. &#x27;I cried. Briefly.&#x27; flat and quick. Brisk, practical and a little proud on &#x27;I had an empire to take.&#x27; &quot;I had an empire to take.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.
+
+----------
+
+NARRATION PACK V07 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-4.5s] Innocent and helpful-sounding, with a sly undertone. Slow and pleasant on &#x27;standing politely nearby&#x27;. &quot;So I helped. With advice. With money.&quot;
+[5.3-10.3s] Innocent and helpful-sounding, with a sly undertone. Slow and pleasant on &#x27;standing politely nearby&#x27;. &quot;And with a great many Russian soldiers, standing politely nearby.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.
+
+----------
+
+NARRATION PACK V08 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-6.0s] Mock-proud announcement. Say the year as &#x27;seventeen sixty-four&#x27;. A dry beat before &#x27;Unanimously.&#x27; &quot;1764. Stanisław is elected King of Poland. Unanimously.&quot;
+[6.8-13.8s] Calm and pleasant, as if describing a picnic. Light and matter-of-fact on &#x27;We each took a slice.&#x27; &quot;And this summer, Prussia, Austria and I sat down with a map of Poland.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.
+
+----------
+
+NARRATION PACK V09 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-3.5s] Calm and pleasant, as if describing a picnic. Light and matter-of-fact on &#x27;We each took a slice.&#x27; &quot;We each took a slice.&quot;
+[4.3-8.3s] Mock sympathy, low pitch. Dry on &#x27;Of slightly less.&#x27; Gently amused on &#x27;a very sad letter&#x27;. &quot;Stanisław is still king. Of slightly less.&quot;
+[9.1-13.1s] Mock sympathy, low pitch. Dry on &#x27;Of slightly less.&#x27; Gently amused on &#x27;a very sad letter&#x27;. &quot;He wrote me a very sad letter.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.</pre></div><div class="clips" style="margin-top:14px">
+<div class="clip"><div><div class="sid">V01</div><div class="tm">15s</div></div><div class="body">
+<div class="meta"><span class="tag CINEMATIC">goes over P03, P03</span></div><p class="seg"><strong>P03</strong> “1755. I am twenty-six, married to the worst husband in Russia, and very bored.”</p><p class="seg"><strong>P03</strong> “Then the British ambassador arrives with a new secretary.”</p><div class="cb "><button type="button" class="copy" data-t="p2">Copy prompt</button><pre id="p2">NARRATION PACK V01 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-8.5s] Wry storytelling, low-medium pitch, unhurried. Say the year as &#x27;seventeen fifty-five&#x27;. Flat and weary on &#x27;very bored&#x27;. &quot;1755. I am twenty-six, married to the worst husband in Russia, and very bored.&quot;
+[9.3-13.8s] Wry storytelling, low-medium pitch, unhurried. Say the year as &#x27;seventeen fifty-five&#x27;. Flat and weary on &#x27;very bored&#x27;. &quot;Then the British ambassador arrives with a new secretary.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.</pre></div></div></div>
+<div class="clip"><div><div class="sid">V02</div><div class="tm">15s</div></div><div class="body">
+<div class="meta"><span class="tag CINEMATIC">goes over P04, P04, P06</span></div><p class="seg"><strong>P04</strong> “Polish. Tall. Speaks many languages. Reads philosophy. Blushes.”</p><p class="seg"><strong>P04</strong> “His name: Stanisław Poniatowski.”</p><p class="seg"><strong>P06</strong> “He sneaked into the palace in a blond wig.”</p><div class="cb "><button type="button" class="copy" data-t="p3">Copy prompt</button><pre id="p3">NARRATION PACK V02 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-4.5s] Amused, slightly fond list, each word its own small beat. A little smile on &#x27;Blushes.&#x27; Say the name carefully: Stah-NEE-swahf Pon-yah-TOFF-skee. &quot;Polish. Tall. Speaks many languages. Reads philosophy. Blushes.&quot;
+[5.3-7.8s] Amused, slightly fond list, each word its own small beat. A little smile on &#x27;Blushes.&#x27; Say the name carefully: Stah-NEE-swahf Pon-yah-TOFF-skee. &quot;His name: Stanisław Poniatowski.&quot;
+[8.6-13.1s] Dry and mocking. Deadpan on &#x27;Very subtle.&#x27; A tiny pause before &#x27;Everybody noticed.&#x27;, delivered flat. &quot;He sneaked into the palace in a blond wig.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.</pre></div></div></div>
+<div class="clip"><div><div class="sid">V03</div><div class="tm">15s</div></div><div class="body">
+<div class="meta"><span class="tag CINEMATIC">goes over P06, P06, P08</span></div><p class="seg"><strong>P06</strong> “A disguise. Very subtle. Nobody noticed.”</p><p class="seg"><strong>P06</strong> “Everybody noticed.”</p><p class="seg"><strong>P08</strong> “Then, one night, my husband&#x27;s guards caught Stanisław in his wig.”</p><div class="cb "><button type="button" class="copy" data-t="p4">Copy prompt</button><pre id="p4">NARRATION PACK V03 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-4.0s] Dry and mocking. Deadpan on &#x27;Very subtle.&#x27; A tiny pause before &#x27;Everybody noticed.&#x27;, delivered flat. &quot;A disguise. Very subtle. Nobody noticed.&quot;
+[4.8-6.3s] Dry and mocking. Deadpan on &#x27;Very subtle.&#x27; A tiny pause before &#x27;Everybody noticed.&#x27;, delivered flat. &quot;Everybody noticed.&quot;
+[7.1-12.6s] Low and suspenseful, a storyteller building tension. A small teasing lift on the question. &quot;Then, one night, my husband&#x27;s guards caught Stanisław in his wig.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.</pre></div></div></div>
+<div class="clip"><div><div class="sid">V04</div><div class="tm">15s</div></div><div class="body">
+<div class="meta"><span class="tag CINEMATIC">goes over P08, P09</span></div><p class="seg"><strong>P08</strong> “Did my husband throw him in prison?”</p><p class="seg"><strong>P09</strong> “No. He invited him to supper. With me.”</p><div class="cb "><button type="button" class="copy" data-t="p5">Copy prompt</button><pre id="p5">NARRATION PACK V04 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-4.5s] Low and suspenseful, a storyteller building tension. A small teasing lift on the question. &quot;Did my husband throw him in prison?&quot;
+[5.3-9.3s] Deadpan disbelief, clipped short phrases with small pauses. Dry and slow on &#x27;The most awkward dinner in Russian history.&#x27; A sly beat before &#x27;And I have attended many.&#x27; &quot;No. He invited him to supper. With me.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.</pre></div></div></div>
+<div class="clip"><div><div class="sid">V05</div><div class="tm">15s</div></div><div class="body">
+<div class="meta"><span class="tag CINEMATIC">goes over P09, P09</span></div><p class="seg"><strong>P09</strong> “And with his own mistress. Four of us. One table.”</p><p class="seg"><strong>P09</strong> “The most awkward dinner in Russian history. And I have attended many.”</p><div class="cb "><button type="button" class="copy" data-t="p6">Copy prompt</button><pre id="p6">NARRATION PACK V05 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-5.5s] Deadpan disbelief, clipped short phrases with small pauses. Dry and slow on &#x27;The most awkward dinner in Russian history.&#x27; A sly beat before &#x27;And I have attended many.&#x27; &quot;And with his own mistress. Four of us. One table.&quot;
+[6.3-12.3s] Deadpan disbelief, clipped short phrases with small pauses. Dry and slow on &#x27;The most awkward dinner in Russian history.&#x27; A sly beat before &#x27;And I have attended many.&#x27; &quot;The most awkward dinner in Russian history. And I have attended many.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.</pre></div></div></div>
+<div class="clip"><div><div class="sid">V06</div><div class="tm">15s</div></div><div class="body">
+<div class="meta"><span class="tag CINEMATIC">goes over P10, P10, P10</span></div><p class="seg"><strong>P10</strong> “After that, Stanisław was sent home to Poland.”</p><p class="seg"><strong>P10</strong> “I cried. Briefly.”</p><p class="seg"><strong>P10</strong> “I had an empire to take.”</p><div class="cb "><button type="button" class="copy" data-t="p7">Copy prompt</button><pre id="p7">NARRATION PACK V06 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-4.5s] Matter-of-fact. &#x27;I cried. Briefly.&#x27; flat and quick. Brisk, practical and a little proud on &#x27;I had an empire to take.&#x27; &quot;After that, Stanisław was sent home to Poland.&quot;
+[5.3-7.3s] Matter-of-fact. &#x27;I cried. Briefly.&#x27; flat and quick. Brisk, practical and a little proud on &#x27;I had an empire to take.&#x27; &quot;I cried. Briefly.&quot;
+[8.1-11.6s] Matter-of-fact. &#x27;I cried. Briefly.&#x27; flat and quick. Brisk, practical and a little proud on &#x27;I had an empire to take.&#x27; &quot;I had an empire to take.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.</pre></div></div></div>
+<div class="clip"><div><div class="sid">V07</div><div class="tm">15s</div></div><div class="body">
+<div class="meta"><span class="tag CINEMATIC">goes over P14, P14</span></div><p class="seg"><strong>P14</strong> “So I helped. With advice. With money.”</p><p class="seg"><strong>P14</strong> “And with a great many Russian soldiers, standing politely nearby.”</p><div class="cb "><button type="button" class="copy" data-t="p8">Copy prompt</button><pre id="p8">NARRATION PACK V07 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-4.5s] Innocent and helpful-sounding, with a sly undertone. Slow and pleasant on &#x27;standing politely nearby&#x27;. &quot;So I helped. With advice. With money.&quot;
+[5.3-10.3s] Innocent and helpful-sounding, with a sly undertone. Slow and pleasant on &#x27;standing politely nearby&#x27;. &quot;And with a great many Russian soldiers, standing politely nearby.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.</pre></div></div></div>
+<div class="clip"><div><div class="sid">V08</div><div class="tm">15s</div></div><div class="body">
+<div class="meta"><span class="tag CINEMATIC">goes over P15, P17</span></div><p class="seg"><strong>P15</strong> “1764. Stanisław is elected King of Poland. Unanimously.”</p><p class="seg"><strong>P17</strong> “And this summer, Prussia, Austria and I sat down with a map of Poland.”</p><div class="cb "><button type="button" class="copy" data-t="p9">Copy prompt</button><pre id="p9">NARRATION PACK V08 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-6.0s] Mock-proud announcement. Say the year as &#x27;seventeen sixty-four&#x27;. A dry beat before &#x27;Unanimously.&#x27; &quot;1764. Stanisław is elected King of Poland. Unanimously.&quot;
+[6.8-13.8s] Calm and pleasant, as if describing a picnic. Light and matter-of-fact on &#x27;We each took a slice.&#x27; &quot;And this summer, Prussia, Austria and I sat down with a map of Poland.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.</pre></div></div></div>
+<div class="clip"><div><div class="sid">V09</div><div class="tm">15s</div></div><div class="body">
+<div class="meta"><span class="tag CINEMATIC">goes over P17, P18, P18</span></div><p class="seg"><strong>P17</strong> “We each took a slice.”</p><p class="seg"><strong>P18</strong> “Stanisław is still king. Of slightly less.”</p><p class="seg"><strong>P18</strong> “He wrote me a very sad letter.”</p><div class="cb "><button type="button" class="copy" data-t="p10">Copy prompt</button><pre id="p10">NARRATION PACK V09 | 15s | 9:16 vertical | 720p
+ATTACH: one start image only (any dark, still palace frame, for example your L1 study plate).
+PURPOSE: this clip is made only for its audio. Keep the picture almost still: very slow, subtle push-in, nobody on screen, nobody speaking on screen, no lip movement anywhere. No on-screen text, captions or subtitles.
+NARRATION: Catherine the Great speaks OFF-CAMERA as a voice-over. She is NOT on screen.
+VOICE: mature woman, 41, warm low-medium female voice, smooth and slightly husky, light German-Russian accent, formal English with no contractions, dry and amused; the same voice for every line; only she speaks.
+LINES IN ORDER, each spoken once, starting at the time shown, with about one second of clean silence between lines:
+[0.5-3.5s] Calm and pleasant, as if describing a picnic. Light and matter-of-fact on &#x27;We each took a slice.&#x27; &quot;We each took a slice.&quot;
+[4.3-8.3s] Mock sympathy, low pitch. Dry on &#x27;Of slightly less.&#x27; Gently amused on &#x27;a very sad letter&#x27;. &quot;Stanisław is still king. Of slightly less.&quot;
+[9.1-13.1s] Mock sympathy, low pitch. Dry on &#x27;Of slightly less.&#x27; Gently amused on &#x27;a very sad letter&#x27;. &quot;He wrote me a very sad letter.&quot;
+After the last line: silence until 15.0 s.
+PACE: natural and unhurried, about two words per second; a small natural pause at every comma and full stop; no slow motion, no drawn-out words; every line finishes inside its time window.
+AUDIO: ONLY Catherine&#x27;s voice, only the quoted words, each once, in this order. No other voice at all: nobody answers, repeats, whispers or laughs. No added sighs, gasps or breaths. Very quiet room tone only between lines, no sound effects, no background music, so each line can be cut out cleanly.</pre></div></div></div>
+</div></section></main></div>
+<script>
+document.addEventListener('click',async ev=>{const b=ev.target.closest('button.copy');if(!b)return;
+const el=document.getElementById(b.dataset.t);const txt=el.innerText;const old=b.textContent;
+try{await navigator.clipboard.writeText(txt);b.textContent='Copied';b.classList.add('done');}
+catch(err){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press Ctrl+C';}
+setTimeout(()=>{b.textContent=old;b.classList.remove('done');},1800);});
+</script></body></html>
